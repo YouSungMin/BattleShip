@@ -2,11 +2,15 @@
 //
 #include "Map.h"
 #include <iostream>
+#include "GameManager.h"
+#include <random>
 
 int main()
 {
-	Map map;
-	map.PrintMap();
+	srand(time(0));
+
+	GameManager Game;
+	Game.Play();
 }
 
 // 프로그램 실행: <Ctrl+F5> 또는 [디버그] > [디버깅하지 않고 시작] 메뉴
